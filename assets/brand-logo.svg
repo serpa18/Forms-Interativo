@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+  <defs>
+    <linearGradient id="aresBrandGrad" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="aresBgGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191627" />
+      <stop offset="100%" stop-color="#0B0B10" />
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="url(#aresBgGrad)" stroke="url(#aresBrandGrad)" stroke-width="2" />
+  <path d="M24 9L36 14.5V23.2C36 30.8 30.9 36.8 24 39.2C17.1 36.8 12 30.8 12 23.2V14.5L24 9Z" stroke="url(#aresBrandGrad)" stroke-width="2.4" stroke-linejoin="round" />
+  <path d="M24 16L26.3 21.7L32 24L26.3 26.3L24 32L21.7 26.3L16 24L21.7 21.7L24 16Z" fill="url(#aresBrandGrad)" />
+</svg>
