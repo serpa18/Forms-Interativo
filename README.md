@@ -11,6 +11,30 @@ Plugin WordPress completo para qualificação de leads em **formato de chat inte
 
 ---
 
+## Capturas de tela
+
+> Todas as imagens abaixo utilizam dados fictícios de demonstração.
+
+### Formulário conversacional (Desktop e Mobile)
+
+| Desktop (conversa em andamento) | Mobile (boas-vindas e 1ª pergunta) |
+| --- | --- |
+| <img src="docs/screenshots/chat-form.png" alt="Formulário conversacional Ares Chat Form no desktop" width="600" /> | <img src="docs/screenshots/chat-mobile.png" alt="Formulário conversacional Ares Chat Form no celular" width="220" /> |
+
+### Painel CRM · Funil Kanban (`/respostas`)
+
+![Painel CRM Kanban do Ares Chat Form](docs/screenshots/crm-kanban.png)
+
+### Detalhes do lead na gaveta lateral
+
+![Gaveta lateral de detalhes do lead no CRM](docs/screenshots/crm-drawer.png)
+
+### Editor visual do formulário (`/respostas#editor` / `/editar`)
+
+![Editor visual do formulário no painel Ares Chat Form](docs/screenshots/form-editor.png)
+
+---
+
 ## Principais funcionalidades
 
 ### 1. Formulário conversacional (`/`)
@@ -72,6 +96,8 @@ ares-chat-form/
 │   ├── admin.js                # Lógica do CRM, filtros, gaveta, WhatsApp e editor visual
 │   ├── brand-logo.svg          # Logo vetorial genérica (substituível pela sua marca)
 │   └── coach-avatar.svg        # Avatar vetorial genérico (substituível pela sua foto)
+├── docs/
+│   └── screenshots/            # Capturas de tela de demonstração exibidas no README
 ├── .gitignore
 ├── LICENSE
 └── README.md
